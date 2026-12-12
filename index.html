@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cadastro de atendimento | Clínica Santa Luzia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+
+    <aside class="lateral">
+      <div class="marca">
+        <span class="marca-icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg>
+        </span>
+        <span class="marca-nome">Clínica Santa Luzia</span>
+      </div>
+
+      <div class="lateral-texto">
+        <h1>Cadastro de atendimento</h1>
+        <p>Preencha os dados do paciente para abrir um novo atendimento. Campos com <span class="obrig">*</span> são obrigatórios.</p>
+      </div>
+
+      <ul class="etapas">
+        <li><a href="#identificacao">Identificação</a></li>
+        <li><a href="#contato">Contato e endereço</a></li>
+        <li><a href="#familia">Família e escolaridade</a></li>
+      </ul>
+    </aside>
+
+    <main class="conteudo">
+      <form class="formulario" action="atendimentos.php" method="post">
+
+        <fieldset id="identificacao">
+          <legend>Identificação</legend>
+
+          <div class="campo span-2">
+            <label for="nome">Nome completo <span class="obrig">*</span></label>
+            <input type="text" id="nome" name="nome" maxlength="100" placeholder="Como consta no documento" required>
+          </div>
+
+          <div class="campo">
+            <label for="data_de_nascimento">Data de nascimento <span class="obrig">*</span></label>
+            <input type="date" id="data_de_nascimento" name="data_de_nascimento" required>
+          </div>
+
+          <div class="campo">
+            <label for="genero">Gênero <span class="obrig">*</span></label>
+            <select id="genero" name="genero" required>
+              <option value="" disabled selected>Selecione</option>
+              <option>Feminino</option>
+              <option>Masculino</option>
+              <option>Outro</option>
+              <option>Prefiro não informar</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="CPF">CPF <span class="obrig">*</span></label>
+            <input type="text" id="CPF" name="CPF" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" required>
+          </div>
+
+          <div class="campo">
+            <label for="CNS">Cartão Nacional de Saúde (CNS) <span class="obrig">*</span></label>
+            <input type="text" id="CNS" name="CNS" inputmode="numeric" maxlength="15" placeholder="15 dígitos" required>
+          </div>
+
+          <div class="campo">
+            <label for="estado_civil">Estado civil <span class="obrig">*</span></label>
+            <select id="estado_civil" name="estado_civil" required>
+              <option value="" disabled selected>Selecione</option>
+              <option>Solteiro(a)</option>
+              <option>Casado(a)</option>
+              <option>União estável</option>
+              <option>Divorciado(a)</option>
+              <option>Viúvo(a)</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="naturalidade">Naturalidade <span class="obrig">*</span></label>
+            <input type="text" id="naturalidade" name="naturalidade" maxlength="50" placeholder="Cidade - UF" required>
+          </div>
+        </fieldset>
+
+        <fieldset id="contato">
+          <legend>Contato e endereço</legend>
+
+          <div class="campo">
+            <label for="telefone">Telefone <span class="obrig">*</span></label>
+            <input type="tel" id="telefone" name="telefone" inputmode="tel" placeholder="(88) 90000-0000" required>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail <span class="obrig">*</span></label>
+            <input type="email" id="email" name="email" maxlength="100" placeholder="nome@exemplo.com" required>
+          </div>
+
+          <div class="campo span-2">
+            <label for="endereco">Endereço <span class="obrig">*</span></label>
+            <input type="text" id="endereco" name="endereco" maxlength="50" placeholder="Rua, número, bairro" required>
+          </div>
+        </fieldset>
+
+        <fieldset id="familia">
+          <legend>Família e escolaridade</legend>
+
+          <div class="campo span-2">
+            <label for="nome_da_mae">Nome da mãe <span class="obrig">*</span></label>
+            <input type="text" id="nome_da_mae" name="nome_da_mae" maxlength="100" required>
+          </div>
+
+          <div class="campo">
+            <label for="escolaridade">Escolaridade</label>
+            <select id="escolaridade" name="escolaridade">
+              <option value="">Não informada</option>
+              <option>Fundamental incompleto</option>
+              <option>Fundamental completo</option>
+              <option>Médio incompleto</option>
+              <option>Médio completo</option>
+              <option>Superior incompleto</option>
+              <option>Superior completo</option>
+              <option>Pós-graduação</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="nome_do_responsavel">Nome do responsável</label>
+            <input type="text" id="nome_do_responsavel" name="nome_do_responsavel" maxlength="100" placeholder="Apenas para menores de idade">
+          </div>
+        </fieldset>
+
+        <div class="acoes">
+          <button type="reset" class="btn btn-secundario">Limpar campos</button>
+          <button type="submit" class="btn btn-primario">Salvar atendimento</button>
+        </div>
+
+      </form>
+    </main>
+
+  </div>
+</body>
+</html>

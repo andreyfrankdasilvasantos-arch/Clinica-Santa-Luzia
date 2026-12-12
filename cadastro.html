@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cadastro de funcionários | Clínica Santa Luzia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+
+    <aside class="lateral">
+      <div class="marca">
+        <span class="marca-icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg>
+        </span>
+        <span class="marca-nome">Clínica Santa Luzia</span>
+      </div>
+
+      <div class="lateral-texto">
+        <h1>Cadastro de funcionários</h1>
+        <p>Preencha os dados do funcionário para cadastrar. Campos com <span class="obrig">*</span> são obrigatórios.</p>
+      </div>
+
+      <ul class="etapas">
+        <li><a href="administrativo.html">Voltar ao início</a></li>
+        <li><a href="cagos.html">Cargos e tabelas auxiliares</a></li>
+        <li><a href="status.html">Status dos funcionários</a></li>
+      </ul>
+    </aside>
+
+    <main class="conteudo">
+      <form class="formulario" action="adm.php" method="post">
+
+        <fieldset id="identificacao">
+          <legend>Identificação</legend>
+
+          <div class="campo">
+            <label for="nome">Nome <span class="obrig">*</span></label>
+            <input type="text" id="nome" name="nome" maxlength="50" placeholder="Como consta no documento" required>
+          </div>
+
+          <div class="campo">
+            <label for="sobrenome">Sobrenome <span class="obrig">*</span></label>
+            <input type="text" id="sobrenome" name="sobrenome" maxlength="50" placeholder="Como consta no documento" required>
+          </div>
+
+          <div class="campo">
+            <label for="data_nascimento">Data de nascimento <span class="obrig">*</span></label>
+            <input type="date" id="data_nascimento" name="data_nascimento" required>
+          </div>
+
+          <div class="campo">
+            <label for="genero">Gênero <span class="obrig">*</span></label>
+            <select id="genero" name="genero" required>
+              <option value="" disabled selected>Selecione</option>
+              <option>Feminino</option>
+              <option>Masculino</option>
+              <option>Outro</option>
+              <option>Prefiro não informar</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="CPF">CPF <span class="obrig">*</span></label>
+            <input type="text" id="CPF" name="CPF" inputmode="numeric" maxlength="14" placeholder="Ex: 000.000.000-00" required>
+          </div>
+
+          <div class="campo">
+            <label for="CNS">Cartão Nacional de Saúde (CNS) <span class="obrig">*</span></label>
+            <input type="text" id="CNS" name="CNS" inputmode="numeric" maxlength="15" placeholder="15 dígitos" required>
+          </div>
+
+          <div class="campo">
+            <label for="cargo">Cargos <span class="obrig">*</span></label>
+            <select id="cargo" name="cargo" required>
+              <option value="" disabled selected>Selecione</option>
+              <option>Recepcionista</option>
+              <option>Medico(a)</option>
+              <option>Enfermeiro(a)</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="orgao">Órgão emissor <span class="obrig">*</span></label>
+            <select id="orgao" name="orgao" required>
+              <option value="" disabled selected>Selecione</option>
+              <option>Nenhum</option>
+              <option>CMR</option>
+              <option>COREN</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="UF">UF <span class="obrig">*</span></label>
+            <input type="text" id="UF" name="UF" maxlength="50" placeholder="UF" required>
+          </div>
+
+          <div class="campo">
+            <label for="numero_conselho">Número do conselho <span class="obrig">*</span></label>
+            <input type="text" id="numero_conselho" name="numero_conselho" maxlength="50" placeholder="Ex: 123456" required>
+          </div>
+        </fieldset>
+
+        <fieldset id="contato">
+          <legend>Contato</legend>
+
+          <div class="campo">
+            <label for="celular">Celular <span class="obrig">*</span></label>
+            <input type="tel" id="celular" name="celular" inputmode="tel" placeholder="(88) 90000-0000" required>
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail <span class="obrig">*</span></label>
+            <input type="email" id="email" name="email" maxlength="100" placeholder="nome@exemplo.com" required>
+          </div>
+        </fieldset>
+
+        <fieldset id="familia">
+          <legend>Cadastro final</legend>
+
+          <div class="campo">
+            <label for="senha">Senha <span class="obrig">*</span></label>
+            <input type="text" id="senha" name="senha" maxlength="50" placeholder="Digite a senha" required>
+          </div>
+
+          <div class="campo">
+            <label for="data">Data de cadastro <span class="obrig">*</span></label>
+            <input type="date" id="data" name="data" maxlength="50" required>
+          </div>
+
+          <div class="acoes">
+            <button type="reset" class="btn btn-secundario">Limpar campos</button>
+            <button type="submit" class="btn btn-primario">Salvar informações</button>
+          </div>
+        </fieldset>
+
+      </form>
+    </main>
+
+  </div>
+</body>
+</html>
