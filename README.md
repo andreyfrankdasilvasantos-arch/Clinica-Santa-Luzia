@@ -31,9 +31,10 @@ Disciplinas: Programação Web, Gerenciamento de Conteúdo e Design Gráfico com
 Equipe de Desenvolvimento
 
 O projeto foi elaborado pelos seguintes integrantes:
-
-Ana Luiza Ramos de Lima;
-Ana Nivia de Moraes Felix;
-Italo Lima dos Santos;
+João Bosco de Lima Gonçalves;
+Jhulliane Vitória de Sousa Ferreira;
+Ellen Tais Francilino Bezerra;
+Vanessa da Silva Correia;
+Andrey Frank da Silva Santos;
 Raiane Alves da Silva;
 Rodrigo Alves da Silva.
